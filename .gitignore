@@ -4,3 +4,6 @@
 # 강의노트에서만 쓰는 그림 (로컬 전용)
 images/linreg_wm811k/
 images/detection_wafer/
+
+# macOS Finder 메타데이터
+.DS_Store
